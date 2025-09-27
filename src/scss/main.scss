@@ -1,15 +1,20 @@
-// Trạng thái ban đầu của tất cả các element có data-aos
+// Tệp: src/scss/main.scss
+
+// Đặt @use ở đầu tệp
+@use 'animations';
+
+// Các quy tắc CSS/SCSS khác
 [data-aos] {
     opacity: 0;
     transition-property: transform, opacity;
-    transition-duration: 600ms; // Giá trị mặc định, sẽ bị JS ghi đè
-    transition-timing-function: ease; // Giá trị mặc định
+
+    // Sử dụng Biến CSS (tùy chọn)
+    transition-duration: var(--aos-duration, 600ms);
+    transition-timing-function: var(--aos-easing, ease);
+    transition-delay: var(--aos-delay, 0ms);
 
     &.aos-animate {
         opacity: 1;
-        transform: none; // Reset transform về mặc định
+        transform: none;
     }
 }
-
-// Import các định nghĩa animation chi tiết
-@import 'animations';

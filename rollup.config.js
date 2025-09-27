@@ -29,9 +29,15 @@ module.exports = {
     ],
     plugins: [
         scss({
-            output: 'dist/aos-tn823.min.css',
-            outputStyle: 'compressed',
-            sourceMap: !isProduction,
+            // SỬA ĐIỂM NÀY: Thay chuỗi output bằng object cấu hình
+            output: {
+                // Tên tệp CSS mong muốn và vị trí
+                file: 'dist/aos-tn823.min.css',
+                outputStyle: 'compressed',
+                sourceMap: !isProduction,
+            },
+            // Đảm bảo rollup không tạo tệp băm CSS ngẫu nhiên
+            fileName: 'aos-tn823.min.css',
         }),
         babel({
             babelHelpers: 'bundled',

@@ -47,10 +47,10 @@ const AOSTN823 = (() => {
         const easing = el.dataset.aosEasing || globalOptions.easing;
         const delay = el.dataset.aosDelay || globalOptions.delay;
 
-        // Áp dụng các tùy chỉnh inline
-        el.style.transitionDuration = `${duration}ms`;
-        el.style.transitionTimingFunction = easing;
-        el.style.transitionDelay = `${delay}ms`;
+        // Áp dụng các tùy chỉnh bằng cách thiết lập Biến CSS trên phần tử
+        el.style.setProperty('--aos-duration', `${duration}ms`);
+        el.style.setProperty('--aos-easing', easing);
+        el.style.setProperty('--aos-delay', `${delay}ms`);
 
         // Thêm class để kích hoạt animation
         el.classList.add('aos-animate');
