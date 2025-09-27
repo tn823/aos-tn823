@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>aos-tn823 Demo</title>
+    <link rel="stylesheet" href="../dist/aos-tn823.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="header">
+        <h1>aos-tn823 Demo</h1>
+        <p>Scroll down to see the animations</p>
+    </div>
+
+    <div class="container">
+        <div class="box" data-aos="fade-up">Fade Up</div>
+        <div class="box" data-aos="fade-down">Fade Down</div>
+        <div class="box" data-aos="fade-right">Fade Right</div>
+        <div class="box" data-aos="fade-left">Fade Left</div>
+
+        <div class="box" data-aos="zoom-in" data-aos-duration="1000">Zoom In (1000ms)</div>
+        <div class="box" data-aos="zoom-out" data-aos-delay="500">Zoom Out (500ms delay)</div>
+
+        <div class="box" data-aos="flip-left" data-aos-easing="ease-in-out">Flip Left (ease-in-out)</div>
+        <div class="box" data-aos="flip-right">Flip Right</div>
+
+        <div class="box" data-aos="rotate">Rotate</div>
+    </div>
+
+    <div class="footer">
+        <p>End of content.</p>
+    </div>
+
+    <script src="../dist/aos-tn823.umd.js"></script>
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            AOSTN823.init({
+                once: false, // Animation sẽ lặp lại mỗi khi cuộn vào/ra
+                offset: 50,
+                duration: 800
+            });
+        });
+    </script>
+</body>
+
+</html>

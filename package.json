@@ -1,0 +1,32 @@
+{
+  "name": "aos-tn823",
+  "version": "1.0.0",
+  "description": "A lightweight scroll animation library powered by IntersectionObserver.",
+  "main": "dist/aos-tn823.cjs.js",
+  "module": "dist/aos-tn823.esm.js",
+  "browser": "dist/aos-tn823.umd.js",
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "dev": "rollup -c -w",
+    "build": "rollup -c"
+  },
+  "keywords": [
+    "aos",
+    "scroll",
+    "animation",
+    "IntersectionObserver"
+  ],
+  "author": "Your Name",
+  "license": "MIT",
+  "devDependencies": {
+    "@babel/core": "^7.24.7",
+    "@babel/preset-env": "^7.24.7",
+    "@rollup/plugin-babel": "^6.0.4",
+    "@rollup/plugin-terser": "^0.4.4",
+    "rollup": "^4.18.0",
+    "rollup-plugin-scss": "^4.0.0",
+    "sass": "^1.77.4"
+  }
+}

@@ -1,0 +1,15 @@
+// Trạng thái ban đầu của tất cả các element có data-aos
+[data-aos] {
+    opacity: 0;
+    transition-property: transform, opacity;
+    transition-duration: 600ms; // Giá trị mặc định, sẽ bị JS ghi đè
+    transition-timing-function: ease; // Giá trị mặc định
+
+    &.aos-animate {
+        opacity: 1;
+        transform: none; // Reset transform về mặc định
+    }
+}
+
+// Import các định nghĩa animation chi tiết
+@import 'animations';
